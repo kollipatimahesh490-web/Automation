@@ -2,8 +2,8 @@ name: Prune Playwright Reports
 
 on:
   schedule:
-    # Runs daily at 15:40 UTC (adjust as needed)
-    - cron: '40 15 * * *'
+    # Runs daily at 17:10 UTC (adjust as needed)
+    - cron: '10 17 * * *'
   workflow_dispatch: {}
 
 jobs:
