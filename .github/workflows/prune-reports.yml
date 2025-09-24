@@ -1,0 +1,36 @@
+name: Prune Playwright Reports
+
+on:
+  schedule:
+    # Runs daily at 15:40 UTC (adjust as needed)
+    - cron: '40 15 * * *'
+  workflow_dispatch: {}
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install dependencies (fast)
+        run: |
+          npm ci --silent || true
+
+      - name: Run prune (90 days)
+        run: |
+          node scripts/prune-old-reports.js --days=90
+
+      - name: Upload logs
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: prune-logs-${{ github.run_id }}
+          path: |
+            # capture repository prune activity in logs (script prints to stdout)
+            .

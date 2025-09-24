@@ -1,0 +1,26 @@
+{
+  "name": "playwrightmcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:json": "npx playwright test --reporter=json > test-results.json",
+    "report": "node scripts/generate-playwright-excel-report.js test-results.json",
+    "test-and-report": "node scripts/run-tests-and-generate-report.js",
+    "test-and-report:chromium": "node scripts/run-tests-and-generate-report-chromium.js",
+    "test-and-report:firefox": "node scripts/run-tests-and-generate-report.js --project=firefox",
+    "test-and-report:webkit": "node scripts/run-tests-and-generate-report.js --project=webkit",
+    "prune-reports": "node scripts/prune-old-reports.js",
+    "prune-reports:dry": "node scripts/prune-old-reports.js --dry-run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.3"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "Sr No": 1,
+    "Test Scenario": "Verify homepage loads successfully",
+    "Test Steps": "1. Open Chrome browser\n2. Navigate to https://skill-rok-201.skillrok.com/\n3. Verify page loads without errors\n4. Verify title contains 'Skolasti'"
+  },
+  {
+    "Sr No": 2,
+    "Test Scenario": "Verify header menu options are displayed",
+    "Test Steps": "1. Open homepage\n2. Check header has options: Learning Library, About, Contact, Subscription, Login\n3. Verify each menu item is clickable"
+  },
+  {
+    "Sr No": 3,
+    "Test Scenario": "Verify Learning Library navigation",
+    "Test Steps": "1. Click on 'Learning Library' from header\n2. Verify that the page loads successfully\n3. Verify page subtitle contains 'Courses'"
+  },
+  {
+    "Sr No": 4,
+    "Test Scenario": "Verify About Us navigation",
+    "Test Steps": "1. Click on 'About' from header\n2. Verify About page loads\n3. Verify it contains platform details"
+  },
+  {
+    "Sr No": 5,
+    "Test Scenario": "Verify Contact Us navigation",
+    "Test Steps": "1. Click on 'Contact' from header\n2. Verify Contact page loads\n3. Verify contact form fields (Name, Email, Message) are visible"
+  },
+  {
+    "Sr No": 6,
+    "Test Scenario": "Verify Subscription navigation",
+    "Test Steps": "1. Click on 'Subscription' from header\n2. Verify subscription page loads\n3. Verify subscription plans are displayed"
+  },
+  {
+    "Sr No": 7,
+    "Test Scenario": "Verify Login page navigation",
+    "Test Steps": "1. Click on 'Login' from header\n2. Verify login page loads\n3. Verify username and password fields are visible"
+  },
+  {
+    "Sr No": 8,
+    "Test Scenario": "Verify dropdown menu options in header",
+    "Test Steps": "1. Hover over header menu items\n2. Verify dropdown options appear\n3. Verify each option is clickable and navigates correctly"
+  },
+  {
+    "Sr No": 9,
+    "Test Scenario": "Verify search functionality on homepage",
+    "Test Steps": "1. Locate search bar on homepage\n2. Enter a keyword (e.g., 'Math')\n3. Click search\n4. Verify relevant results are displayed"
+  },
+  {
+    "Sr No": 10,
+    "Test Scenario": "Verify search functionality in Learning Library",
+    "Test Steps": "1. Go to Learning Library page\n2. Locate search bar\n3. Enter a keyword (e.g., 'Science')\n4. Click search\n5. Verify relevant courses appear"
+  },
+  {
+    "Sr No": 11,
+    "Test Scenario": "Verify search functionality on Subscription page",
+    "Test Steps": "1. Navigate to Subscription page\n2. Locate search bar\n3. Enter a keyword (e.g., 'Plan')\n4. Click search\n5. Verify relevant subscription options appear"
+  },
+  {
+    "Sr No": 12,
+    "Test Scenario": "Verify Contact form validation",
+    "Test Steps": "1. Open Contact page\n2. Leave all fields empty and click Submit\n3. Verify validation messages are shown\n4. Enter invalid email and check error message"
+  },
+  {
+    "Sr No": 13,
+    "Test Scenario": "Verify footer links",
+    "Test Steps": "1. Scroll to bottom of homepage\n2. Verify footer contains links: Privacy Policy, Terms of Service\n3. Click each link and verify correct page opens"
+  },
+  {
+    "Sr No": 14,
+    "Test Scenario": "Verify responsiveness across devices",
+    "Test Steps": "1. Open homepage\n2. Resize browser to mobile width\n3. Verify menu collapses into hamburger\n4. Verify all sections adjust without layout issues"
+  },
+  {
+    "Sr No": 15,
+    "Test Scenario": "Verify images and banners load correctly",
+    "Test Steps": "1. Open homepage\n2. Verify all banners/images load without broken links\n3. Repeat on Learning Library, About, Subscription, and Contact pages"
+  },
+  {
+    "Sr No": 16,
+    "Test Scenario": "Verify browser compatibility",
+    "Test Steps": "1. Open site on Chrome\n2. Open site on Firefox\n3. Open site on Edge\n4. Verify UI and functionality are consistent across browsers"
+  }
+]
